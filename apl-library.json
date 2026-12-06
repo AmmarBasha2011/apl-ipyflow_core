@@ -1,0 +1,20 @@
+{
+  "name": "ipyflow_core",
+  "package": "ipyflow-core",
+  "version": "1.0.0",
+  "title": "مكتبة ipyflow_core — مكتبة ipyflow للغة APL للغة APL",
+  "description": "مكتبة ipyflow للغة APL. كلمات عربية للغة APL تلف حزمة ipyflow.",
+  "entry": "ipyflow_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipyflow-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipyflow_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipyflow_core"
+}
